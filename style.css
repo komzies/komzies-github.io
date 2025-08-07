@@ -1,0 +1,18 @@
+body {
+background-color: purple;
+color: white;
+padding: 10px;
+}
+
+
+#image {
+float: left;
+}
+
+#description {
+float:bottom;
+}
+
+#reviews {
+clear: both;
+}
